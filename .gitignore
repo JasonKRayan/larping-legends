@@ -1,0 +1,15 @@
+# Rojo build files
+*.rbxl
+*.rbxlx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+sourcemap.json
